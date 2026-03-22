@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abe Reyes — Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <span class="nav-brand">AR</span>
+    <div class="nav-links">
+      <a href="#welcome-section">Home</a>
+      <a href="#project-section">Projects</a>
+      <a href="#skills-section">Skills</a>
+      <a href="#profile-link">Contact</a>
+    </div>
+  </nav>
+
+  <section id="welcome-section">
+    <div class="welcome-content">
+      <p class="welcome-label">Hi, I'm</p>
+      <h1>Abe Reyes</h1>
+      <p class="welcome-subtitle">Full-Stack Developer</p>
+      <p class="welcome-description">
+        I obsess over the gap between code that works and code that lasts.
+        SaaS platforms, game engines, clean architecture — whatever it takes.
+      </p>
+      <a href="#project-section" class="cta-button">See My Work</a>
+    </div>
+  </section>
+
+  <section id="project-section">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-subtitle">Things I've built from the ground up</p>
+
+    <div class="projects-grid">
+
+      <div class="project-tile">
+        <div class="project-header">
+          <h3>NeedThisDone.com</h3>
+          <span class="project-status live">Live</span>
+        </div>
+        <p class="project-description">
+          Full-stack SaaS platform — clients browse services, book appointments, and pay deposits.
+          Lighthouse SEO 100% &amp; Accessibility 100%. Ships with inline editing, AI search,
+          and 5 Vercel Cron jobs for automated workflows.
+        </p>
+        <ul class="project-stats">
+          <li>62 public pages · 18 admin pages · 121 API routes</li>
+          <li>160 components · 9 context providers · 67 utility modules</li>
+          <li>Stripe payments · Supabase auth · Redis cache · Google Calendar</li>
+        </ul>
+        <div class="tech-tags">
+          <span>Next.js 14</span>
+          <span>TypeScript</span>
+          <span>Tailwind</span>
+          <span>Supabase</span>
+          <span>Stripe</span>
+          <span>Playwright</span>
+          <span>AI SDK</span>
+        </div>
+        <div class="project-links">
+          <a href="https://needthisdone.com" target="_blank" class="link-primary">View Live Site</a>
+          <a href="https://github.com/AbeJitsu/Need_This_Done" target="_blank" class="link-secondary">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-tile">
+        <div class="project-header">
+          <h3>Black Belt Billionaire</h3>
+          <span class="project-status game">Game</span>
+        </div>
+        <p class="project-description">
+          Financial education board game built in Next.js. Players balance loans, market volatility,
+          and life setbacks across 12 investment classes — racing to $10k/month in passive income.
+          Pure TypeScript engine with zero UI dependencies and a full action-reducer architecture.
+        </p>
+        <ul class="project-stats">
+          <li>24-space board · 18 decision types · 12 investment classes</li>
+          <li>3,700+ lines of pure TypeScript engine · action-reducer pattern</li>
+          <li>3,175 lines of Vitest tests across 5 suites · TDD throughout</li>
+        </ul>
+        <div class="tech-tags">
+          <span>Next.js 16</span>
+          <span>React 19</span>
+          <span>TypeScript</span>
+          <span>Tailwind CSS 4</span>
+          <span>Vitest</span>
+          <span>shadcn/ui</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/AbeJitsu/BlackBeltBillionaire" target="_blank" class="link-primary">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="skills-section">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-subtitle">What I reach for</p>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <div class="skill-tags">
+          <span>TypeScript</span><span>JavaScript</span><span>Python</span><span>SQL</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Frontend</h4>
+        <div class="skill-tags">
+          <span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>Framer Motion</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Backend</h4>
+        <div class="skill-tags">
+          <span>Node.js</span><span>Supabase</span><span>PostgreSQL</span><span>Redis</span><span>Medusa</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Testing</h4>
+        <div class="skill-tags">
+          <span>Vitest</span><span>Playwright</span><span>TDD</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>Infrastructure</h4>
+        <div class="skill-tags">
+          <span>Vercel</span><span>Railway</span><span>Stripe</span><span>Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="footer-label">Let's build something together</p>
+    <a id="profile-link" href="https://github.com/AbeJitsu" target="_blank">
+      GitHub — @AbeJitsu
+    </a>
+  </footer>
+
+</body>
+</html>
